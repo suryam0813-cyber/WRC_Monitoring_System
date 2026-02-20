@@ -1,0 +1,29 @@
+{
+    "poll_interval": 10,
+    "watchlist": [
+        {
+            "hive": "HKEY_LOCAL_MACHINE",
+            "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "label": "Global_Startup",
+            "risk": "Medium"
+        },
+        {
+            "hive": "HKEY_CURRENT_USER",
+            "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "label": "User_Startup",
+            "risk": "Medium"
+        },
+        {
+            "hive": "HKEY_LOCAL_MACHINE",
+            "path": "SOFTWARE\\Policies\\Microsoft\\Windows Defender",
+            "label": "Defender_Policy",
+            "risk": "Critical"
+        },
+        {
+            "hive": "HKEY_LOCAL_MACHINE",
+            "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+            "label": "Shell_Integrity",
+            "risk": "High"
+        }
+    ]
+}
